@@ -1,0 +1,122 @@
+:root {
+  --neon-green: #00ff41;
+  --dark-bg: #050505;
+  --terminal-font: 'Courier New', Courier, monospace;
+}
+
+body {
+  background-color: var(--dark-bg);
+  background-image: 
+    linear-gradient(rgba(0, 255, 65, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 255, 65, 0.1) 1px, transparent 1px);
+  background-size: 20px 20px; /* This creates the grid background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: var(--terminal-font);
+  color: var(--neon-green);
+  overflow: hidden;
+}
+
+/* Glassmorphism with a Hacker Twist */
+.login-container {
+  background: rgba(0, 0, 0, 0.85);
+  padding: 40px;
+  border: 1px solid var(--neon-green);
+  border-radius: 5px;
+  box-shadow: 0 0 20px rgba(0, 255, 65, 0.2);
+  width: 320px;
+  text-align: center;
+  position: relative;
+}
+
+.glitch-wrapper {
+  margin-bottom: 30px;
+}
+
+.glitch {
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  position: relative;
+  text-shadow: 0 0 10px var(--neon-green);
+}
+
+.input-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.input-group label {
+  display: block;
+  font-size: 12px;
+  margin-bottom: 5px;
+  opacity: 0.8;
+}
+
+input {
+  width: 100%;
+  background: #111;
+  border: 1px solid #333;
+  padding: 10px;
+  color: var(--neon-green);
+  font-family: var(--terminal-font);
+  outline: none;
+  box-sizing: border-box;
+}
+
+input:focus {
+  border-color: var(--neon-green);
+  box-shadow: 0 0 10px rgba(0, 255, 65, 0.3);
+}
+
+/* Button Styling - Neon Glow */
+.hack-button {
+  width: 100%;
+  background: transparent;
+  border: 1px solid var(--neon-green);
+  color: var(--neon-green);
+  padding: 12px;
+  font-family: var(--terminal-font);
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.hack-button:hover {
+  background: var(--neon-green);
+  color: black;
+  box-shadow: 0 0 30px var(--neon-green);
+}
+
+.status-bar {
+  margin-top: 20px;
+  font-size: 10px;
+  color: #555;
+}
+
+/* Blinking Cursor Animation */
+.blink {
+  animation: blinker 1s linear infinite;
+}
+
+@keyframes blinker {
+  50% { opacity: 0; }
+}@keyframes load {
+  0% { width: 0%; }
+  100% { width: 100%; }
+}
+.user-intel {
+  margin-top: 20px;
+  padding-top: 10px;
+  border-top: 1px dashed #00ff41;
+  font-size: 10px;
+  text-align: left;
+  color: #00ff41;
+  opacity: 0.6;
+  font-family: 'Courier New', monospace;
+}
